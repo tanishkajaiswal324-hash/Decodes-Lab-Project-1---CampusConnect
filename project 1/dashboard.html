@@ -1,0 +1,613 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | CampusConnect</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Dashboard Header -->
+
+    <header class="navbar">
+
+        <div class="top-header">
+
+            <h2 class="logo">CampusConnect</h2>
+
+            <div>
+                <a href="index.html" class="btn">Home</a>
+
+                <a href="login.html" id="logout-btn" class="login-btn">
+                    Logout
+                </a>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main Dashboard -->
+
+    <main class="dashboard-layout">
+
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <h2>Student Menu</h2>
+
+            <nav aria-label="Student Dashboard Navigation">
+
+                <a href="#overview">Overview</a>
+
+                <a href="#profile">My Profile</a>
+
+                <a href="#attendance">Attendance</a>
+
+                <a href="#subjects">My Subjects</a>
+
+                <a href="#timetable">Class Timetable</a>
+
+                <a href="#results">Examination Results</a>
+
+                <a href="#announcements">Announcements</a>
+
+                <a href="#study-materials">Study Materials</a>
+
+                <a href="contact.html">Help and Support</a>
+
+            </nav>
+
+        </aside>
+
+
+
+        <!-- Dashboard Main Content -->
+
+        <div class="dashboard-main">
+
+
+            <!-- Welcome Section -->
+
+            <section id="overview">
+
+                <h1>
+                    Welcome, <span id="welcome-name">Student</span>!
+                </h1>
+
+                <p>
+                    Welcome to your personal CampusConnect dashboard.
+                </p>
+
+            </section>
+
+
+
+            <!-- Student Profile -->
+
+            <section class="student-profile" id="profile">
+
+                <div class="profile-avatar">
+
+                    <span id="profile-initial">S</span>
+
+                </div>
+
+                <div class="profile-information">
+
+                    <h2 id="student-name">Student Name</h2>
+
+                    <p id="student-email">
+                        student@gmail.com
+                    </p>
+
+                    <p>
+                        Student ID:
+                        <span id="student-id">CC1001</span>
+                    </p>
+
+                    <p>
+                        Account Status:
+                        <span id="account-status">Active</span>
+                    </p>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- Account Details -->
+
+            <section class="table-box">
+
+                <h2>My Account Details</h2>
+
+                <table>
+
+                    <tbody>
+
+                        <tr>
+                            <th>Full Name</th>
+                            <td id="profile-name">Student Name</td>
+                        </tr>
+
+                        <tr>
+                            <th>Gmail ID</th>
+                            <td id="profile-email">student@gmail.com</td>
+                        </tr>
+
+                        <tr>
+                            <th>Student ID</th>
+                            <td id="profile-student-id">CC1001</td>
+                        </tr>
+
+                        <tr>
+                            <th>Roll Number</th>
+                            <td id="roll-number">Not Available</td>
+                        </tr>
+
+                        <tr>
+                            <th>Department</th>
+                            <td id="student-department">
+                                Information Technology
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th>Course</th>
+                            <td id="student-course">B.E.</td>
+                        </tr>
+
+                        <tr>
+                            <th>Academic Year</th>
+                            <td id="student-year">Second Year</td>
+                        </tr>
+
+                        <tr>
+                            <th>Current Semester</th>
+                            <td id="student-semester">Semester 4</td>
+                        </tr>
+
+                        <tr>
+                            <th>Mobile Number</th>
+                            <td id="student-mobile">Not Provided</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+
+            <!-- Student Summary -->
+
+            <section class="dashboard-box">
+
+                <div class="dashboard-card">
+
+                    <h3>Attendance</h3>
+
+                    <h2 id="attendance-value">85%</h2>
+
+                    <p>Overall Attendance</p>
+
+                </div>
+
+
+                <div class="dashboard-card">
+
+                    <h3>Current CGPA</h3>
+
+                    <h2 id="cgpa-value">8.5</h2>
+
+                    <p>Academic Performance</p>
+
+                </div>
+
+
+                <div class="dashboard-card">
+
+                    <h3>Subjects</h3>
+
+                    <h2 id="subject-count">6</h2>
+
+                    <p>Current Semester Subjects</p>
+
+                </div>
+
+
+                <div class="dashboard-card">
+
+                    <h3>Pending Assignments</h3>
+
+                    <h2 id="assignment-count">2</h2>
+
+                    <p>Assignments to Complete</p>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- Attendance Details -->
+
+            <section class="table-box" id="attendance">
+
+                <h2>Attendance Details</h2>
+
+                <p>Subject-wise attendance information.</p>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Subject</th>
+                            <th>Present</th>
+                            <th>Total Classes</th>
+                            <th>Attendance</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="attendance-table">
+
+                        <tr>
+                            <td>Engineering Mathematics</td>
+                            <td>35</td>
+                            <td>40</td>
+                            <td>87.5%</td>
+                        </tr>
+
+                        <tr>
+                            <td>Database Management System</td>
+                            <td>32</td>
+                            <td>38</td>
+                            <td>84.2%</td>
+                        </tr>
+
+                        <tr>
+                            <td>Computer Networks</td>
+                            <td>34</td>
+                            <td>40</td>
+                            <td>85%</td>
+                        </tr>
+
+                        <tr>
+                            <td>Operating Systems</td>
+                            <td>30</td>
+                            <td>36</td>
+                            <td>83.3%</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+
+            <!-- My Subjects -->
+
+            <section class="table-box" id="subjects">
+
+                <h2>My Subjects</h2>
+
+                <p>Subjects enrolled in the current semester.</p>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Subject Code</th>
+                            <th>Subject Name</th>
+                            <th>Credits</th>
+                            <th>Faculty</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="subjects-table">
+
+                        <tr>
+                            <td>IT401</td>
+                            <td>Database Management System</td>
+                            <td>4</td>
+                            <td>Faculty 1</td>
+                        </tr>
+
+                        <tr>
+                            <td>IT402</td>
+                            <td>Computer Networks</td>
+                            <td>4</td>
+                            <td>Faculty 2</td>
+                        </tr>
+
+                        <tr>
+                            <td>IT403</td>
+                            <td>Operating Systems</td>
+                            <td>3</td>
+                            <td>Faculty 3</td>
+                        </tr>
+
+                        <tr>
+                            <td>IT404</td>
+                            <td>Engineering Mathematics</td>
+                            <td>4</td>
+                            <td>Faculty 4</td>
+                        </tr>
+
+                        <tr>
+                            <td>IT405</td>
+                            <td>Software Engineering</td>
+                            <td>3</td>
+                            <td>Faculty 5</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+
+            <!-- Class Timetable -->
+
+            <section class="table-box" id="timetable">
+
+                <h2>Class Timetable</h2>
+
+                <p>Weekly class schedule.</p>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Day</th>
+                            <th>9:00 - 10:00</th>
+                            <th>10:00 - 11:00</th>
+                            <th>11:00 - 12:00</th>
+                            <th>1:00 - 2:00</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Monday</td>
+                            <td>Mathematics</td>
+                            <td>DBMS</td>
+                            <td>Networks</td>
+                            <td>Practical</td>
+                        </tr>
+
+                        <tr>
+                            <td>Tuesday</td>
+                            <td>Operating Systems</td>
+                            <td>Mathematics</td>
+                            <td>DBMS</td>
+                            <td>Practical</td>
+                        </tr>
+
+                        <tr>
+                            <td>Wednesday</td>
+                            <td>Networks</td>
+                            <td>DBMS</td>
+                            <td>Mathematics</td>
+                            <td>Library</td>
+                        </tr>
+
+                        <tr>
+                            <td>Thursday</td>
+                            <td>Mathematics</td>
+                            <td>Operating Systems</td>
+                            <td>Networks</td>
+                            <td>Practical</td>
+                        </tr>
+
+                        <tr>
+                            <td>Friday</td>
+                            <td>DBMS</td>
+                            <td>Networks</td>
+                            <td>Operating Systems</td>
+                            <td>Library</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+
+            <!-- Examination Results -->
+
+            <section class="table-box" id="results">
+
+                <h2>Examination Results</h2>
+
+                <p>Previous semester academic results.</p>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Semester</th>
+                            <th>Examination</th>
+                            <th>Result</th>
+                            <th>SGPA</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="results-table">
+
+                        <tr>
+                            <td>Semester 1</td>
+                            <td>University Examination</td>
+                            <td>Pass</td>
+                            <td>7.8</td>
+                        </tr>
+
+                        <tr>
+                            <td>Semester 2</td>
+                            <td>University Examination</td>
+                            <td>Pass</td>
+                            <td>8.1</td>
+                        </tr>
+
+                        <tr>
+                            <td>Semester 3</td>
+                            <td>University Examination</td>
+                            <td>Pass</td>
+                            <td>8.5</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+
+            <!-- Announcements -->
+
+            <section class="table-box" id="announcements">
+
+                <h2>Latest Announcements</h2>
+
+                <article>
+
+                    <h3>Semester Examination Notice</h3>
+
+                    <p>
+                        Students are advised to check the examination
+                        timetable and important instructions.
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>College Event</h3>
+
+                    <p>
+                        Information about upcoming college events
+                        and activities is available here.
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Assignment Submission</h3>
+
+                    <p>
+                        Students should submit their pending assignments
+                        before the announced deadline.
+                    </p>
+
+                </article>
+
+                <a href="announcements.html" class="btn">
+                    View All Announcements
+                </a>
+
+            </section>
+
+
+
+            <!-- Study Materials -->
+
+            <section class="table-box" id="study-materials">
+
+                <h2>Study Materials</h2>
+
+                <p>
+                    Access your academic notes and learning resources.
+                </p>
+
+                <article>
+
+                    <h3>Lecture Notes</h3>
+
+                    <p>
+                        Subject-wise lecture notes and classroom materials.
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Reference Books</h3>
+
+                    <p>
+                        Recommended books and additional study material.
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Previous Question Papers</h3>
+
+                    <p>
+                        Previous examination papers for practice.
+                    </p>
+
+                </article>
+
+                <a href="resources.html" class="btn">
+                    View All Resources
+                </a>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <h2>CampusConnect</h2>
+
+        <p>Your College, Your Campus, Your Connection.</p>
+
+        <p>© 2026 CampusConnect. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
