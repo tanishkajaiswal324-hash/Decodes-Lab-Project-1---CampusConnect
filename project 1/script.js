@@ -1,13 +1,4 @@
 
-/* =====================================
-   CAMPUSCONNECT - JAVASCRIPT
-===================================== */
-
-
-/* =====================================
-   1. PASSWORD SHOW AND HIDE
-===================================== */
-
 const passwordInput = document.getElementById("student-password");
 const passwordButton = document.getElementById("toggle-password");
 const eyeSlash = document.getElementById("eye-slash");
@@ -44,11 +35,6 @@ if (passwordInput && passwordButton) {
 
 }
 
-
-/* =====================================
-   2. STUDENT LOGIN
-===================================== */
-
 const loginForm = document.getElementById("login-form");
 
 const studentNameInput = document.getElementById("student-name-input");
@@ -70,9 +56,6 @@ if (loginForm) {
 
         const studentPassword = passwordInput.value;
 
-
-        // Check Student Name
-
         if (studentName.length < 2) {
 
             loginMessage.textContent = "Please enter your full name.";
@@ -82,8 +65,6 @@ if (loginForm) {
         }
 
 
-        // Check Gmail ID
-
         if (!studentEmail.endsWith("@gmail.com")) {
 
             loginMessage.textContent = "Please enter a valid Gmail ID.";
@@ -92,8 +73,6 @@ if (loginForm) {
 
         }
 
-
-        // Check Strong Password
 
         const strongPassword =
             /^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{8,}$/;
@@ -108,8 +87,6 @@ if (loginForm) {
         }
 
 
-        // Create Student Information
-
         const student = {
 
             name: studentName,
@@ -121,8 +98,6 @@ if (loginForm) {
         };
 
 
-        // Save Login Session
-
         try {
 
             sessionStorage.setItem(
@@ -132,8 +107,7 @@ if (loginForm) {
 
             loginMessage.textContent = "Login successful! Opening Dashboard...";
 
-            // Open Student Dashboard
-
+           
             window.location.href = "dashboard.html";
 
         } catch (error) {
@@ -147,10 +121,6 @@ if (loginForm) {
 
 }
 
-
-/* =====================================
-   3. STUDENT DASHBOARD
-===================================== */
 
 const dashboardPage = document.querySelector(".dashboard-layout");
 
@@ -170,17 +140,12 @@ if (dashboardPage) {
 
     }
 
-
-    // Prevent Dashboard Access Without Login
-
     if (!student || !student.name || !student.email) {
 
         window.location.href = "login.html";
 
     } else {
 
-
-        // Display Student Name
 
         const welcomeName = document.getElementById("welcome-name");
 
@@ -202,8 +167,6 @@ if (dashboardPage) {
         }
 
 
-        // Display Student Gmail
-
         const studentEmail = document.getElementById("student-email");
 
         const profileEmail = document.getElementById("profile-email");
@@ -218,8 +181,6 @@ if (dashboardPage) {
         }
 
 
-        // Display First Letter of Student Name
-
         const profileInitial = document.getElementById("profile-initial");
 
         if (profileInitial) {
@@ -228,9 +189,6 @@ if (dashboardPage) {
                 student.name.charAt(0).toUpperCase();
 
         }
-
-
-        // Display Student ID
 
         const studentId = document.getElementById("student-id");
 
@@ -250,11 +208,6 @@ if (dashboardPage) {
 
 }
 
-
-/* =====================================
-   4. STUDENT LOGOUT
-===================================== */
-
 const logoutButton = document.getElementById("logout-btn");
 
 if (logoutButton) {
@@ -263,11 +216,7 @@ if (logoutButton) {
 
         event.preventDefault();
 
-        // Remove Student Login Session
-
         sessionStorage.removeItem("campusconnectStudent");
-
-        // Return to Login Page
 
         window.location.href = "login.html";
 
@@ -275,19 +224,12 @@ if (logoutButton) {
 
 }
 
-
-/* =====================================
-   5. HOME PAGE SEARCH
-===================================== */
-
 const searchForm = document.getElementById("search-form");
 
 const searchInput = document.getElementById("search-input");
 
 const searchResults = document.getElementById("search-results");
 
-
-// Website Pages and Keywords
 
 const searchPages = [
 
@@ -342,8 +284,6 @@ const searchPages = [
 ];
 
 
-// Search Function
-
 function searchWebsite() {
 
     if (!searchInput || !searchResults) {
@@ -359,8 +299,6 @@ function searchWebsite() {
     }
 
 
-    // Find Matching Pages
-
     const matchingPages = searchPages.filter(function (page) {
 
         return (
@@ -370,8 +308,6 @@ function searchWebsite() {
 
     });
 
-
-    // Display Search Results
 
     if (matchingPages.length > 0) {
 
@@ -401,9 +337,6 @@ function searchWebsite() {
 
 }
 
-
-// Search While Typing
-
 if (searchInput) {
 
     searchInput.addEventListener("input", function () {
@@ -414,8 +347,6 @@ if (searchInput) {
 
 }
 
-
-// Search Form Submit
 
 if (searchForm) {
 
@@ -429,10 +360,6 @@ if (searchForm) {
 
 }
 
-
-/* =====================================
-   6. MOBILE NAVIGATION MENU
-===================================== */
 
 const menuButton = document.getElementById("menu-btn");
 
@@ -452,8 +379,6 @@ if (menuButton && navigationLinks) {
     });
 
 
-    // Close Menu After Selecting a Link
-
     const navItems = navigationLinks.querySelectorAll("a");
 
     navItems.forEach(function (link) {
@@ -471,10 +396,6 @@ if (menuButton && navigationLinks) {
 }
 
 
-/* =====================================
-   7. CONTACT FORM
-===================================== */
-
 const contactForm = document.getElementById("contact-form");
 
 const contactStatus = document.getElementById("contact-status");
@@ -486,14 +407,10 @@ if (contactForm) {
 
         event.preventDefault();
 
-        // Show Success Message
-
         contactStatus.textContent =
             "Thank you! Your message has been recorded in this demo.";
 
         contactStatus.style.color = "#3B7651";
-
-        // Clear Contact Form
 
         contactForm.reset();
 
