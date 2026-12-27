@@ -1,11 +1,4 @@
 
-/* =====================================
-   CAMPUSCONNECT - MAIN CSS
-===================================== */
-
-
-/* Basic CSS */
-
 * {
     margin: 0;
     padding: 0;
@@ -34,10 +27,6 @@ img {
 }
 
 
-/* =====================================
-   HEADER AND NAVIGATION
-===================================== */
-
 .navbar {
     background-color: #F5F0EB;
     padding: 15px 5%;
@@ -57,8 +46,6 @@ img {
     font-weight: bold;
 }
 
-
-/* Search Bar */
 
 .search-container {
     position: relative;
@@ -116,7 +103,7 @@ img {
 }
 
 
-/* Header Buttons */
+
 
 .login-btn {
     display: inline-block;
@@ -131,7 +118,6 @@ img {
 }
 
 
-/* Mobile Menu Button */
 
 .menu-btn {
     background-color: #A47764;
@@ -144,7 +130,6 @@ img {
 }
 
 
-/* Navigation Links */
 
 .home-nav {
     display: none;
@@ -168,10 +153,6 @@ img {
 }
 
 
-/* =====================================
-   HERO SECTION
-===================================== */
-
 .hero {
     position: relative;
     min-height: 450px;
@@ -193,7 +174,6 @@ img {
     z-index: 0;
 }
 
-/* Dark Overlay for Better Text Visibility */
 
 .hero::before {
     content: "";
@@ -226,10 +206,6 @@ img {
 }
 
 
-/* =====================================
-   BUTTONS
-===================================== */
-
 .btn {
     display: inline-block;
     background-color: #A47764;
@@ -251,10 +227,6 @@ button.btn {
     cursor: pointer;
 }
 
-
-/* =====================================
-   COMMON SECTIONS
-===================================== */
 
 .section {
     padding: 45px 6%;
@@ -279,10 +251,6 @@ button.btn {
 }
 
 
-/* =====================================
-   ABOUT SECTION
-===================================== */
-
 .about-box {
     display: grid;
     grid-template-columns: 1fr;
@@ -298,10 +266,6 @@ button.btn {
     border-radius: 8px;
 }
 
-
-/* =====================================
-   CARDS
-===================================== */
 
 .card-grid {
     display: grid;
@@ -349,10 +313,6 @@ button.btn {
     color: #26343D;
 }
 
-
-/* =====================================
-   LOGIN AND CONTACT FORMS
-===================================== */
 
 .form-box {
     background-color: #F8F4F0;
@@ -402,10 +362,6 @@ button.btn {
 }
 
 
-/* =====================================
-   PASSWORD SHOW / HIDE
-===================================== */
-
 .password-container {
     position: relative;
     width: 100%;
@@ -443,8 +399,6 @@ button.btn {
 }
 
 
-/* Password Instructions */
-
 .password-instructions {
     background-color: #EAE4DF;
     padding: 12px 15px;
@@ -462,20 +416,12 @@ button.btn {
     padding-left: 20px;
 }
 
-
-/* =====================================
-   STUDENT DASHBOARD
-===================================== */
-
 .dashboard-layout {
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
     padding: 25px 6%;
 }
-
-
-/* Dashboard Sidebar */
 
 .sidebar {
     background-color: #F8F4F0;
@@ -502,9 +448,6 @@ button.btn {
     color: #A47764;
 }
 
-
-/* Dashboard Main */
-
 .dashboard-main {
     min-width: 0;
 }
@@ -513,8 +456,6 @@ button.btn {
     margin-bottom: 25px;
 }
 
-
-/* Student Profile */
 
 .student-profile {
     display: flex;
@@ -528,7 +469,6 @@ button.btn {
     border: 1px solid #E0D8D1;
 }
 
-/* Profile Initial Logo */
 
 .profile-avatar {
     width: 75px;
@@ -554,8 +494,6 @@ button.btn {
     color: #59656E;
 }
 
-
-/* Dashboard Summary Cards */
 
 .dashboard-box {
     display: grid;
@@ -583,10 +521,6 @@ button.btn {
     font-size: 28px;
 }
 
-
-/* =====================================
-   TABLES
-===================================== */
 
 .table-box {
     background-color: #F8F4F0;
@@ -624,18 +558,10 @@ td {
 }
 
 
-/* =====================================
-   CONTACT PAGE
-===================================== */
-
 #contact-form-section {
     scroll-margin-top: 20px;
 }
 
-
-/* =====================================
-   FOOTER
-===================================== */
 
 .footer {
     background-color: #26343D;
@@ -654,10 +580,6 @@ td {
     color: #E2E2E0;
 }
 
-
-/* =====================================
-   TABLET SCREEN
-===================================== */
 
 @media (min-width: 768px) {
 
@@ -685,7 +607,6 @@ td {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    /* Navigation Links on Right Side */
 
     .home-nav {
         width: 100%;
@@ -704,10 +625,6 @@ td {
 
 }
 
-
-/* =====================================
-   DESKTOP SCREEN
-===================================== */
 
 @media (min-width: 1024px) {
 
@@ -735,10 +652,6 @@ td {
 
 }
 
-
-/* =====================================
-   MOBILE SCREEN
-===================================== */
 
 @media (max-width: 767px) {
 
