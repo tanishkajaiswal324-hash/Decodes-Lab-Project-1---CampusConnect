@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3001";
+const API_URL = "https://decodelabs-project-2-campusconnect.onrender.com";
 
 async function loadResources() {
     const table = document.getElementById("resources-data");
